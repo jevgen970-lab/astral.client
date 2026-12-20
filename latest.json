@@ -1,1 +1,1 @@
-{"version":"0.6.3","dll_version":"0.7.6","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Отдельный редактор HUD (Enter сохраняет, Esc отменяет), надёжнее запись повтора и диагностика в log.txt"}
+{"version":"0.6.4","dll_version":"0.7.7","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Повтор v2: модель игрока со скином, броня и предметы в руках, просмотр со свободной камерой (ЛКМ вращать, ПКМ двигать, колесо масштаб)"}
