@@ -1,1 +1,1 @@
-{"version":"0.6.2","dll_version":"0.7.5","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Повтор: клипы MP4 по F8 и запись траектории (.astrep), профили конфига, пиксельный шрифт (опция), фильтр пакета 26.60.05"}
+{"version":"0.6.3","dll_version":"0.7.6","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Отдельный редактор HUD (Enter сохраняет, Esc отменяет), надёжнее запись повтора и диагностика в log.txt"}
