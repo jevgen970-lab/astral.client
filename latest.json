@@ -1,1 +1,1 @@
-{"version":"0.6.1","dll_version":"0.7.4","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Одна кнопка «Скачать версию», удаление версий, старые файлы удаляются сами после обновления"}
+{"version":"0.6.2","dll_version":"0.7.5","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Повтор: клипы MP4 по F8 и запись траектории (.astrep), профили конфига, пиксельный шрифт (опция), фильтр пакета 26.60.05"}
