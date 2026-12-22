@@ -1,1 +1,1 @@
-{"version":"0.6.5","dll_version":"0.7.8","launcher":"AstralLauncher.exe","dll":"AstralClient.dll","notes":"Команды в поиске меню (.hand, .stop, .server и др.), иконки в Potion HUD, хотбар в инвентаре, совместный просмотр двух записей повтора, надёжный бэкап миров, исправлен перезапуск после обновления"}
+{"version": "0.7.0", "dll_version": "0.8.0", "launcher": "AstralLauncher.exe", "dll": "AstralClient.dll", "notes": "Реплеи с миром, скинами и своей камерой, 17 новых модулей, новое меню, команды через точку, FPS-профиль, понятные ошибки запуска"}
