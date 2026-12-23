@@ -1,7 +1,7 @@
 {
-  "version": "0.10.6",
-  "dll_version": "0.10.6",
+  "version": "0.10.7",
+  "dll_version": "0.10.7",
   "launcher": "AstralLauncher.exe",
   "dll": "AstralClient.dll",
-  "notes": "JavaInv больше не меняет броню сам при открытии инвентаря"
+  "notes": "Новые модули: «Китайская шляпа» и «Свинг» с комбо катаной и светящимся следом"
 }
