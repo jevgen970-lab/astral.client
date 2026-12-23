@@ -1,7 +1,7 @@
 {
-  "version": "0.10.5",
-  "dll_version": "0.10.5",
+  "version": "0.10.6",
+  "dll_version": "0.10.6",
   "launcher": "AstralLauncher.exe",
   "dll": "AstralClient.dll",
-  "notes": "Новый модуль «Хитбоксы»: рамки игроков, мобов и предметов, как F3+B в Java"
+  "notes": "JavaInv больше не меняет броню сам при открытии инвентаря"
 }
